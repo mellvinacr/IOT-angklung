@@ -1,0 +1,798 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>513</width>
+    <height>488</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: rgb(218, 203, 169);</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label_8">
+    <property name="geometry">
+     <rect>
+      <x>120</x>
+      <y>80</y>
+      <width>251</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Rockwell</family>
+      <pointsize>14</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+      <underline>true</underline>
+     </font>
+    </property>
+    <property name="text">
+     <string>MULAI PROGRAM</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="BtnPose">
+    <property name="geometry">
+     <rect>
+      <x>180</x>
+      <y>250</y>
+      <width>131</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Rockwell</family>
+      <pointsize>10</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>CONTOH POSE</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_3">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>511</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-color: rgb(170, 0, 0);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::WinPanel</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_4">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>491</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial Black</family>
+      <pointsize>12</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>PENGENALAN KODALY HANDSIGN  ROBOT ANGKLUNG</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_5">
+    <property name="geometry">
+     <rect>
+      <x>110</x>
+      <y>30</y>
+      <width>291</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Cambria</family>
+      <pointsize>12</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>Menggunakan Mediapipe dan SVM</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_6">
+    <property name="geometry">
+     <rect>
+      <x>110</x>
+      <y>440</y>
+      <width>141</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Palatino Linotype</family>
+      <pointsize>11</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>Fikri Ramadhan</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_14">
+    <property name="geometry">
+     <rect>
+      <x>240</x>
+      <y>440</y>
+      <width>171</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Palatino Linotype</family>
+      <pointsize>11</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>15-2020-059</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_16">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>80</y>
+      <width>71</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>logo itenas.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="BtnProgram">
+    <property name="geometry">
+     <rect>
+      <x>180</x>
+      <y>150</y>
+      <width>131</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Rockwell</family>
+      <pointsize>10</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>START</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="BtnQuit">
+    <property name="geometry">
+     <rect>
+      <x>180</x>
+      <y>350</y>
+      <width>131</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Rockwell</family>
+      <pointsize>10</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>QUIT</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_9">
+    <property name="geometry">
+     <rect>
+      <x>120</x>
+      <y>220</y>
+      <width>251</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Rockwell</family>
+      <pointsize>14</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+      <underline>true</underline>
+     </font>
+    </property>
+    <property name="text">
+     <string>CONTOH POSE</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_17">
+    <property name="geometry">
+     <rect>
+      <x>410</x>
+      <y>80</y>
+      <width>71</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>logo itenas.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_7">
+    <property name="geometry">
+     <rect>
+      <x>180</x>
+      <y>420</y>
+      <width>141</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Palatino Linotype</family>
+      <pointsize>11</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>Credit :</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="DropdownComPort">
+    <property name="geometry">
+     <rect>
+      <x>180</x>
+      <y>110</y>
+      <width>101</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>MS Reference Sans Serif</family>
+      <pointsize>10</pointsize>
+     </font>
+    </property>
+    <property name="currentText">
+     <string/>
+    </property>
+    <property name="placeholderText">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="BtnRefreshCom">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>110</y>
+      <width>21</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Rockwell</family>
+      <pointsize>18</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>↻</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionOperasi_Pencerahan">
+   <property name="text">
+    <string>Operasi Pencerahan</string>
+   </property>
+  </action>
+  <action name="actionOperasi_Pengaturan_Kontras">
+   <property name="text">
+    <string>Operasi Kontras</string>
+   </property>
+  </action>
+  <action name="actionOperasi_Kontras">
+   <property name="text">
+    <string>Operasi Kontras</string>
+   </property>
+  </action>
+  <action name="actionOperasi_Peragangan_Kontras">
+   <property name="text">
+    <string>Operasi Peragangan Kontras</string>
+   </property>
+  </action>
+  <action name="actionOperasi_Citra_Negatif">
+   <property name="text">
+    <string>Operasi Citra Negatif</string>
+   </property>
+  </action>
+  <action name="actionOperasi_Citra_Biner">
+   <property name="text">
+    <string>Operasi Citra Biner</string>
+   </property>
+  </action>
+  <action name="actionHistogram_Grayscale">
+   <property name="text">
+    <string>Histogram Grayscale</string>
+   </property>
+  </action>
+  <action name="actionHistogram_RGB">
+   <property name="text">
+    <string>Histogram RGB</string>
+   </property>
+  </action>
+  <action name="actionHistogram_Equalization">
+   <property name="text">
+    <string>Histogram Equalization</string>
+   </property>
+  </action>
+  <action name="actionTranslasi">
+   <property name="text">
+    <string>Translasi</string>
+   </property>
+  </action>
+  <action name="actionmin45_derajat">
+   <property name="text">
+    <string>-45 derajat</string>
+   </property>
+  </action>
+  <action name="action45_derajat">
+   <property name="text">
+    <string>45 derajat</string>
+   </property>
+  </action>
+  <action name="actionRotasimin45_derajat">
+   <property name="text">
+    <string>Rotasi -45 derajat</string>
+   </property>
+  </action>
+  <action name="actionRotasi_45_derajat">
+   <property name="text">
+    <string>Rotasi 45 derajat</string>
+   </property>
+  </action>
+  <action name="actionRotasimin90_derajat">
+   <property name="text">
+    <string>Rotasi -90 derajat</string>
+   </property>
+  </action>
+  <action name="actionRotasi_90_derajat">
+   <property name="text">
+    <string>Rotasi 90 derajat</string>
+   </property>
+  </action>
+  <action name="actionRotasi_180_derajat">
+   <property name="text">
+    <string>Rotasi 180 derajat</string>
+   </property>
+  </action>
+  <action name="actionZoom_in_2x">
+   <property name="text">
+    <string>Zoom in 2x</string>
+   </property>
+  </action>
+  <action name="actionZoom_In_2X">
+   <property name="text">
+    <string>Zoom In 2X</string>
+   </property>
+  </action>
+  <action name="actionCrop">
+   <property name="text">
+    <string>Crop</string>
+   </property>
+  </action>
+  <action name="actionTambah_dan_Kurang">
+   <property name="text">
+    <string>Tambah dan Kurang</string>
+   </property>
+  </action>
+  <action name="actionTambah">
+   <property name="text">
+    <string>Tambah</string>
+   </property>
+  </action>
+  <action name="actionKurang">
+   <property name="text">
+    <string>Kurang</string>
+   </property>
+  </action>
+  <action name="actionKali">
+   <property name="text">
+    <string>Kali</string>
+   </property>
+  </action>
+  <action name="actionBagi">
+   <property name="text">
+    <string>Bagi</string>
+   </property>
+  </action>
+  <action name="actionAND">
+   <property name="text">
+    <string>AND</string>
+   </property>
+  </action>
+  <action name="actionOR">
+   <property name="text">
+    <string>OR</string>
+   </property>
+  </action>
+  <action name="actionXOR">
+   <property name="text">
+    <string>XOR</string>
+   </property>
+  </action>
+  <action name="actionTranspose">
+   <property name="text">
+    <string>Transpose</string>
+   </property>
+  </action>
+  <action name="actionZoom_In_3X">
+   <property name="text">
+    <string>Zoom In 3X</string>
+   </property>
+  </action>
+  <action name="actionZoom_In_4X">
+   <property name="text">
+    <string>Zoom In 4X</string>
+   </property>
+  </action>
+  <action name="actionZoom_Out_3_4">
+   <property name="text">
+    <string>Zoom Out 3/4</string>
+   </property>
+  </action>
+  <action name="actionZoom_Out_1_2">
+   <property name="text">
+    <string>Zoom Out 1/2</string>
+   </property>
+  </action>
+  <action name="actionZoom_Out_1_4">
+   <property name="text">
+    <string>Zoom Out 1/4</string>
+   </property>
+  </action>
+  <action name="actionSkewed_1">
+   <property name="text">
+    <string>Skewed (480 x 720)</string>
+   </property>
+  </action>
+  <action name="actionFilter_Gaussian">
+   <property name="text">
+    <string>Filter Gaussian</string>
+   </property>
+  </action>
+  <action name="actionFilter_Median">
+   <property name="text">
+    <string>Filter Median</string>
+   </property>
+  </action>
+  <action name="actionFilter_Max">
+   <property name="text">
+    <string>Filter Max</string>
+   </property>
+  </action>
+  <action name="actionFilter_Min">
+   <property name="text">
+    <string>Filter Min</string>
+   </property>
+  </action>
+  <action name="actionKernel_a">
+   <property name="text">
+    <string>Kernel a</string>
+   </property>
+  </action>
+  <action name="actionKernel_b">
+   <property name="text">
+    <string>Kernel b</string>
+   </property>
+  </action>
+  <action name="actionKenerl_3x3">
+   <property name="text">
+    <string>Kenerl 3x3</string>
+   </property>
+  </action>
+  <action name="actionKernel_3x3">
+   <property name="text">
+    <string>Kernel 3x3</string>
+   </property>
+  </action>
+  <action name="actionKernel_2x2">
+   <property name="text">
+    <string>Kernel 2x2</string>
+   </property>
+  </action>
+  <action name="actionKernel_i">
+   <property name="text">
+    <string>Kernel i</string>
+   </property>
+  </action>
+  <action name="actionKernel_ii">
+   <property name="text">
+    <string>Kernel ii</string>
+   </property>
+  </action>
+  <action name="actionKernel_iii">
+   <property name="text">
+    <string>Kernel iii</string>
+   </property>
+  </action>
+  <action name="actionKernel_iv">
+   <property name="text">
+    <string>Kernel iv</string>
+   </property>
+  </action>
+  <action name="actionKernel_v">
+   <property name="text">
+    <string>Kernel v</string>
+   </property>
+  </action>
+  <action name="actionKernel_vi">
+   <property name="text">
+    <string>Kernel vi</string>
+   </property>
+  </action>
+  <action name="actionKernel_laplace">
+   <property name="text">
+    <string>Kernel laplace</string>
+   </property>
+  </action>
+  <action name="actionTFD_Smoothing_LPF">
+   <property name="text">
+    <string>TFD Smoothing (LPF) </string>
+   </property>
+  </action>
+  <action name="actionTFD_Deteksi_Tepi_HPF">
+   <property name="text">
+    <string>TFD Deteksi Tepi (HPF)</string>
+   </property>
+  </action>
+  <action name="actionDeteksi_Tepi_Canny">
+   <property name="text">
+    <string>Deteksi Tepi Canny</string>
+   </property>
+  </action>
+  <action name="actionKernel_Sobel">
+   <property name="text">
+    <string>Kernel Sobel</string>
+   </property>
+  </action>
+  <action name="actionKernel_Prewitt">
+   <property name="text">
+    <string>Kernel Prewitt</string>
+   </property>
+  </action>
+  <action name="actionkernel_Robert">
+   <property name="text">
+    <string>kernel Robert</string>
+   </property>
+  </action>
+  <action name="actionOpen_Image">
+   <property name="text">
+    <string>Open Image</string>
+   </property>
+  </action>
+  <action name="actionSave_Image">
+   <property name="text">
+    <string>Save Image</string>
+   </property>
+  </action>
+  <action name="actionOperasi_Grayscale">
+   <property name="text">
+    <string>Operasi Grayscale</string>
+   </property>
+  </action>
+  <action name="actionRotasi">
+   <property name="text">
+    <string>Rotasi</string>
+   </property>
+  </action>
+  <action name="actionResize">
+   <property name="text">
+    <string>Resize</string>
+   </property>
+  </action>
+  <action name="actionResize1">
+   <property name="text">
+    <string>Resize</string>
+   </property>
+  </action>
+  <action name="actionResize_3">
+   <property name="text">
+    <string>Resize</string>
+   </property>
+  </action>
+  <action name="actionTFD_Smoothing_LPF_2">
+   <property name="text">
+    <string>TFD Smoothing (LPF)</string>
+   </property>
+  </action>
+  <action name="actionTFD_Deteksi_tepi_HPF">
+   <property name="text">
+    <string>TFD Deteksi tepi (HPF)</string>
+   </property>
+  </action>
+  <action name="actionCanny_Edge_Detection">
+   <property name="text">
+    <string>Canny Edge Detection</string>
+   </property>
+  </action>
+  <action name="actionKernel_Sobel_2">
+   <property name="text">
+    <string>Kernel Sobel</string>
+   </property>
+  </action>
+  <action name="actionKernel_Prewitt_2">
+   <property name="text">
+    <string>Kernel Prewitt</string>
+   </property>
+  </action>
+  <action name="actionKernel_Robert">
+   <property name="text">
+    <string>Kernel Robert</string>
+   </property>
+  </action>
+  <action name="actionBuat_Noise">
+   <property name="text">
+    <string>Buat Noise</string>
+   </property>
+  </action>
+  <action name="actionDilasi">
+   <property name="text">
+    <string>Dilasi</string>
+   </property>
+  </action>
+  <action name="actionErosi">
+   <property name="text">
+    <string>Erosi</string>
+   </property>
+  </action>
+  <action name="actionOpening">
+   <property name="text">
+    <string>Opening</string>
+   </property>
+  </action>
+  <action name="actionClosing">
+   <property name="text">
+    <string>Closing</string>
+   </property>
+  </action>
+  <action name="actionBinary">
+   <property name="text">
+    <string>Binary</string>
+   </property>
+  </action>
+  <action name="actionBinary_Invers">
+   <property name="text">
+    <string>Binary Invers</string>
+   </property>
+  </action>
+  <action name="actionTrunc">
+   <property name="text">
+    <string>Trunc</string>
+   </property>
+  </action>
+  <action name="actionTo_Zero">
+   <property name="text">
+    <string>To Zero</string>
+   </property>
+  </action>
+  <action name="actionTo_Zero_Invers">
+   <property name="text">
+    <string>To Zero Invers</string>
+   </property>
+  </action>
+  <action name="actionMean_Thresholding">
+   <property name="text">
+    <string>Mean Thresholding</string>
+   </property>
+  </action>
+  <action name="actionGaussian_Thresholding">
+   <property name="text">
+    <string>Gaussian Thresholding</string>
+   </property>
+  </action>
+  <action name="actionOutsu_Thresholding">
+   <property name="text">
+    <string>Outsu Thresholding</string>
+   </property>
+  </action>
+  <action name="actionH3_Identifikasi_Bentuk_Contour">
+   <property name="text">
+    <string>H3 Identifikasi Bentuk (Contour)</string>
+   </property>
+  </action>
+  <action name="actionSkeletonizing">
+   <property name="text">
+    <string>Skeletonizing</string>
+   </property>
+  </action>
+  <action name="actionSemua">
+   <property name="text">
+    <string>Semua</string>
+   </property>
+  </action>
+  <action name="actionGussian">
+   <property name="text">
+    <string>Gussian</string>
+   </property>
+  </action>
+  <action name="actionResize_2">
+   <property name="text">
+    <string>Resize</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
